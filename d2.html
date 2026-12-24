@@ -1,0 +1,14 @@
+﻿<html><body><pre id="out">loading</pre>
+<form id="arm_form101_test" class="arm_form arm_form_101" method="post" data-random-id="101_test"><input name="arm_wp_nonce" value="3eb7a7f80a"><input name="arm_action" value="please-signup"><input name="arm_form_id" value="101"><input name="arm_spam_token" value=""><input name="arm_ux" value=""><input name="arm_pow" value=""></form>
+<script>
+window.__log=[];
+window.ARM_SPAM_FILTER={tokenField:"arm_spam_token",uxField:"arm_ux",powField:"arm_pow",minAge:"2"};
+var of=window.fetch; window.fetch=function(u,o){window.__log.push("FETCH "+u+" "+(o&&o.body?String(o.body).slice(0,300):"")); return of.apply(this,arguments);};
+var oo=XMLHttpRequest.prototype.open; XMLHttpRequest.prototype.open=function(m,u){window.__log.push("XHR "+m+" "+u); return oo.apply(this,arguments);};
+var os=XMLHttpRequest.prototype.send; XMLHttpRequest.prototype.send=function(b){window.__log.push("SEND "+(b?String(b).slice(0,300):"")); return os.apply(this,arguments);};
+</script>
+<script src="https://aagfans.net/wp-content/plugins/armember-membership/js/arm_common.js?ver=8.3"></script>
+<script src="https://aagfans.net/wp-content/plugins/armember-membership/js/arm_spam_filter.js?ver=6.5"></script>
+<script>
+setTimeout(function(){var f=document.getElementById("arm_form101_test"); var v=["arm_spam_token","arm_ux","arm_pow"].map(function(n){return n+"="+(f.querySelector('[name="'+n+'"]')||{}).value;}).join(" | "); document.getElementById("out").innerText="LOG:\n"+window.__log.join("\n")+"\nFIELDS: "+v+"\nARMSELECTOR="+(typeof ARMSELECTOR)+" ARMFLAG="+(typeof ARMFLAG)+" ready="+(typeof armnotReadyReason);},6000);
+</script></body></html>
